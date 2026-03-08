@@ -22,8 +22,8 @@ java PassExample
 
 ## Expected Output
 
-Primitive value after method call: 10
-Object value after method call: 50
+- Primitive value after method call: 10
+- Object value after method call: 50
 
 ## Explanation
 
